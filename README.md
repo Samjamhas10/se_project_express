@@ -34,7 +34,7 @@ The back-end project is focused on creating a server for the WTWR application. T
 ## Plan for improving the project
 
 - Fix basic error responses using custom error middleware to achieve more informative user feedback
-- Fix missing security headers using Helmet middlware vulnerabilities to achieve better protection against XSS
+- Fix missing security headers using Helmet middleware vulnerabilities to achieve better protection against XSS
 
 ## Deployment Instructions
 
@@ -65,17 +65,17 @@ To run the project locally:
 ## System Requirements
 
 - Node.js: v23.11.0 or higher
-- npm: 10.9.2v or higher
+- npm: 10.9.2 or higher
 - MongoDB: v7.0.20 or higher
 - Operating system (Linux, macOS, Windows)
 
 ## Screenshots
 
-## Postman 
+## Postman
 
 ![Postman Screenshot](postman.png)
 
-## MongoDB 
+## MongoDB
 
 ![MongoDB screenshot](mongodb.png)
 
